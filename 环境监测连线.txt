@@ -1,0 +1,6 @@
+dht11 a4
+esp8266
+reset b0
+TX-PA2	RX-PA3
+mq2
+pa0
